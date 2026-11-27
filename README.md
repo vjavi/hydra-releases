@@ -9,13 +9,11 @@ Un equipo de agentes de IA trabajando en tu proyecto.
 ## Instalar
 
 1. Abre **Hydra.dmg** y arrastra **Hydra** a la carpeta **Aplicaciones**.
-2. Abre Hydra desde Aplicaciones.
-3. La primera vez, macOS dice que no puede comprobar que la app es segura, porque no está firmada por Apple. Es normal. Para abrirla:
-   - Cierra ese aviso con **OK** (o **Listo**).
-   - Ve a **Ajustes del Sistema → Privacidad y seguridad**, baja hasta la sección **Seguridad** y pulsa **Abrir igualmente**, junto a «Se bloqueó el uso de "Hydra"».
-   - Confirma con **Abrir igualmente** y tu contraseña (o Touch ID).
+2. Abre Hydra desde Aplicaciones. La primera vez macOS pregunta si quieres abrir una app descargada de internet: pulsa **Abrir**.
 
-Es una sola vez: después Hydra se abre normal y **se actualiza sola** cada vez que sale una versión nueva.
+Hydra está firmada y revisada por Apple (notarizada). Desde ahí **se actualiza sola** cada vez que sale una versión nueva.
+
+> ¿Instalaste una versión anterior a la 0.37.2? No tienes que hacer nada: se actualiza sola a la versión firmada.
 
 ## Qué necesitas
 
